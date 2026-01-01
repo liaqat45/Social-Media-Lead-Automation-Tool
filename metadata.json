@@ -1,0 +1,5 @@
+{
+  "name": "LeadFlow AI",
+  "description": "An enterprise-grade social media lead automation dashboard that captures leads from Instagram and Facebook, uses Gemini AI for personalized follow-ups, and provides deep conversion analytics.",
+  "requestFramePermissions": []
+}
